@@ -14,6 +14,8 @@ psycopg2
 passlib[bcrypt]
 argon2-cffi
 python-jose[cryptography]
+ipykernel
+pymupdf
 
 # =========================
 # Testing / Quality
@@ -42,6 +44,7 @@ langchain-core
 langchain-community
 langchain-openai
 langchain-google-genai
+bs4
 
 # =========================
 # LangGraph
